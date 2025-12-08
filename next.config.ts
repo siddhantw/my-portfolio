@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
     optimizePackageImports: ['framer-motion', 'lucide-react'],
   },
   
+  // Turbopack configuration (Next.js 16 default)
+  turbopack: {},
+  
   // Webpack configuration to handle caching issues
   webpack: (config, { dev, isServer }) => {
     // Configure caching strategy to prevent snapshot issues
