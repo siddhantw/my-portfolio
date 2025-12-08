@@ -118,7 +118,7 @@ export default function Certifications() {
   const stats = [
     { number: "15+", label: "Certifications Earned" },
     { number: "5+", label: "Technology Domains" },
-    { number: "10+", label: "Years of Learning" },
+    { number: "~11", label: "Years of Learning" },
     { number: "100%", label: "Certifications Active" }
   ];
 

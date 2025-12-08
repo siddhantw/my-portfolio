@@ -227,7 +227,7 @@ export default function Services() {
             </h1>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
               Elevate your quality engineering practices with expert guidance, mentorship, 
-              and training from a seasoned professional with 10+ years of experience.
+              and training from a seasoned professional with ~11 years of experience.
             </p>
           </motion.div>
         </div>

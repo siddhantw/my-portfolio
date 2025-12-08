@@ -140,7 +140,7 @@ export default function Skills() {
               Skills & Expertise
             </h1>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-              A comprehensive skill set built over 10+ years in quality engineering, 
+              A comprehensive skill set built over ~11 years in quality engineering, 
               combining technical expertise with leadership experience.
             </p>
           </motion.div>

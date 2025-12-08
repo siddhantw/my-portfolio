@@ -41,7 +41,7 @@ export default function AboutContent({ achievements, workExperience }: { achieve
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-blue-600 dark:text-blue-400">10+</div>
+                  <div className="text-3xl font-bold text-blue-600 dark:text-blue-400">~11</div>
                   <div className="text-sm text-gray-600 dark:text-gray-400">Years Experience</div>
                 </div>
                 <div className="text-center">

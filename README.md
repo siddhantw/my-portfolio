@@ -4,7 +4,7 @@ A modern, responsive portfolio website for Siddhant Wadhwani, Engineering Manage
 
 ## 🚀 About
 
-This portfolio showcases the professional journey of Siddhant Wadhwani, a quality engineering leader with 10+ years of experience. The website highlights his expertise in test automation, engineering leadership, global speaking engagements, and professional achievements including being a BrowserStack Champion and LinkedIn Top Voice.
+This portfolio showcases the professional journey of Siddhant Wadhwani, a quality engineering leader with ~11 years of experience. The website highlights his expertise in test automation, engineering leadership, global speaking engagements, and professional achievements including being a BrowserStack Champion and LinkedIn Top Voice.
 
 ## ✨ Features
 

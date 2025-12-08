@@ -125,7 +125,7 @@ export default function Speaking() {
   ];
 
   const stats = [
-    { number: "120+", label: "Speaking Engagements" },
+    { number: "125+", label: "Speaking Engagements" },
     { number: "50K+", label: "Total Audience Reached" },
     { number: "10+", label: "Countries Spoken In" },
     { number: "95%", label: "Average Session Rating" }

@@ -79,7 +79,7 @@ export default function Testimonials() {
       description: "Average satisfaction rating across all projects"
     },
     {
-      number: "10+",
+      number: "~11",
       label: "Years Experience",
       description: "Proven track record in quality engineering"
     },
