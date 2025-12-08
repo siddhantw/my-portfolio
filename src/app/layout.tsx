@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     default: "Siddhant Wadhwani - Engineering Manager SDET | Quality Engineering Expert",
     template: "%s | Siddhant Wadhwani"
   },
-  description: "Engineering Manager - SDET at Newfold Digital with 10+ years experience. Global tech speaker, BrowserStack Champion, LinkedIn Top Voice. Expert in test automation, quality engineering, and team leadership.",
+  description: "Engineering Manager - SDET at Newfold Digital with ~11 years experience.<br/>Global tech speaker, BrowserStack Champion, LinkedIn Top Voice. Expert in test automation, quality engineering, and team leadership.",
   keywords: [
     "Siddhant Wadhwani",
     "Engineering Manager",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://siddhantwadhwani.com",
     title: "Siddhant Wadhwani - Engineering Manager SDET | Quality Engineering Expert",
-    description: "Engineering Manager - SDET at Newfold Digital with 10+ years experience. Global tech speaker, BrowserStack Champion, LinkedIn Top Voice.",
+    description: "Engineering Manager - SDET at Newfold Digital with ~11 years experience.<br/>Global tech speaker, BrowserStack Champion, LinkedIn Top Voice.",
     siteName: "Siddhant Wadhwani Portfolio",
     images: [
       {
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Siddhant Wadhwani - Engineering Manager SDET",
-    description: "Engineering Manager - SDET at Newfold Digital. Global tech speaker, BrowserStack Champion, LinkedIn Top Voice.",
+    description: "Engineering Manager - SDET at Newfold Digital.<br/>Global tech speaker, BrowserStack Champion, LinkedIn Top Voice.",
     images: ["/og-image.jpg"],
     creator: "@siddhantwadhwani",
   },
@@ -101,6 +101,10 @@ export default function RootLayout({
         <meta name="theme-color" content="#3b82f6" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
+  {/* Rel=me social identity links */}
+  <link rel="me" href="https://linkedin.com/in/siddhantwadhwani" />
+  <link rel="me" href="https://twitter.com/siddhantwadhwani" />
+  <link rel="me" href="https://github.com/siddhantwadhwani" />
         
         {/* Structured Data */}
         <script

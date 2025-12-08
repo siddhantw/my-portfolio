@@ -12,7 +12,7 @@ export default function Skills() {
       color: "bg-blue-500",
       skills: [
         "Selenium WebDriver",
-        "Cypress",
+        "Robot Framework",
         "TestNG/JUnit",
         "REST API Testing", 
         "Mobile Test Automation",
@@ -277,7 +277,7 @@ export default function Skills() {
               className="text-center p-6 bg-blue-50 dark:bg-blue-900/20 rounded-lg"
             >
               <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">
-                10K+
+                20K+
               </div>
               <div className="text-gray-600 dark:text-gray-400">
                 Test Cases Automated
@@ -307,7 +307,7 @@ export default function Skills() {
               className="text-center p-6 bg-purple-50 dark:bg-purple-900/20 rounded-lg"
             >
               <div className="text-4xl font-bold text-purple-600 dark:text-purple-400 mb-2">
-                4K+
+                6K+
               </div>
               <div className="text-gray-600 dark:text-gray-400">
                 Defects Identified
@@ -322,7 +322,7 @@ export default function Skills() {
               className="text-center p-6 bg-orange-50 dark:bg-orange-900/20 rounded-lg"
             >
               <div className="text-4xl font-bold text-orange-600 dark:text-orange-400 mb-2">
-                8+
+                30+
               </div>
               <div className="text-gray-600 dark:text-gray-400">
                 Team Members Managed
